@@ -1,8 +1,8 @@
-# Three checks of the federal wildfire burn-probability map
+# Does the national wildfire burn-probability map anticipate the large fires that follow it?
 
-Code, inputs and outputs for the note "Three checks of the federal wildfire burn-probability map" (Liam Freaney, December 2026).
+Code, inputs and outputs for the preprint "Does the national wildfire burn-probability map anticipate the large fires that follow it? Three tests of the Forest Service's FSim map against fires of 2017–2025" (Liam Freaney, December 2026). An earlier short note, "Three checks of the federal wildfire burn-probability map", used the same code and numbers.
 
-The map is the USDA Forest Service's FSim national burn probability at 270 m (2nd and 3rd editions), the layer under Wildfire Risk to Communities. The note asks three things of it:
+The map is the USDA Forest Service's FSim national burn probability at 270 m (2nd and 3rd editions), the layer under Wildfire Risk to Communities. The paper asks whether a cell's rating anticipates the large fires that follow, in three tests:
 
 1. **Where big fires start, and which ones take towns.** Large-fire origins (NIFC WFIGS, Apr 2020–2025) against the 2nd edition; and, in the West 2017–2020, fires that destroyed 100+ structures against large fires that destroyed none (ICS-209-PLUS).
 2. **Burn scars.** California land burned 2015–2020: how often it re-burned 2021–2025, against comparable unburned land, and what each edition expected.
@@ -15,7 +15,7 @@ The map is the USDA Forest Service's FSim national burn probability at 270 m (2n
 | `original/` | The first runs (November 2026): `b1830_lift.py`, `b1916a_reburn.py`, `b1918g_editions.py` |
 | `out/` | Their outputs: `lift.csv`, `ten_fires.csv`, `REBURN.txt`, `reburn.csv`, `EDITIONS.txt`, `editions_points.csv` |
 | `x-spread-fsim-lift-cold/`, `x-spread-reburn-cold/`, `x-spread-editions-cold/` | The independent rebuilds (15 December 2026). Each has `RULE.md` (the method and the agreement rules, written before the run), `coldrun.py` (written from `RULE.md` alone, without the original code or outputs), `COLD.txt` / `cold.json` (its results) and `READING.md` (the comparison with the originals, made after). All three agree. |
-| `extra/` | `readings.py` and its output `READINGS.txt`: the numbers the rebuilds do not print (the 10,000- and 100,000-acre rows, the second WFIGS coordinate, the burnable-land and West lift, single-fire readings, the 2021 share of re-burn area) |
+| `extra/` | `figures.py`, which draws the paper's four figures from the outputs above (`python extra/figures.py . <folder>`); and `readings.py` with its output `READINGS.txt`: the numbers the rebuilds do not print (the 10,000- and 100,000-acre rows, the second WFIGS coordinate, the burnable-land and West lift, single-fire readings, the 2021 share of re-burn area) |
 | `raw/` | The small inputs, as fetched: WFIGS large-fire points, California perimeters, the California outline |
 
 ## How the numbers were checked
