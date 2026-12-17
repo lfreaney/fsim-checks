@@ -1,0 +1,8 @@
+EDITIONS (B1918g): California, FSim burn probability ed2 (2014 landscape) vs ed3 (2020 landscape)
+40,356 burnable sample points in both; 8.9% inside a 2010-20 perimeter
+  all               n 40,356: Spearman 0.68; median BP 0.0051 -> 0.0055; of ed2's top 10%, 43% still top 10% in ed3; share in the top 10%: 10.0% -> 10.0%
+  unburned 2010-20  n 36,754: Spearman 0.73; median BP 0.0048 -> 0.0055; of ed2's top 10%, 48% still top 10% in ed3; share in the top 10%: 9.6% -> 10.7%
+  scar 2010-20      n  3,602: Spearman 0.07; median BP 0.0080 -> 0.0059; of ed2's top 10%, 6% still top 10% in ed3; share in the top 10%: 14.8% -> 3.4%
+  unburned, latitude 32.5-35: n  6,312, Spearman 0.85
+  unburned, latitude 35-38: n 13,732, Spearman 0.79
+  unburned, latitude 38-42.1: n 16,710, Spearman 0.58

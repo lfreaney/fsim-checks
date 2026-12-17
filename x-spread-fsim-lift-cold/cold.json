@@ -1,0 +1,80 @@
+{
+ "rule": "3492107",
+ "land_cells": 110848775,
+ "a": {
+  "n_file": 2879,
+  "n_date": 2854,
+  "n_box": 2534,
+  "n": 2531,
+  "off_raster": 0,
+  "nonland": 3,
+  "top1": 0.06598182536546819,
+  "top5": 0.22007111813512445,
+  "top10": 0.3619122876333465,
+  "top25": 0.6582378506519162,
+  "median_pct": 83.98598270481564
+ },
+ "b": {
+  "n_member": 34622,
+  "n_years": 6113,
+  "n_1000ac": 2015,
+  "n_nocoord": 0,
+  "n_west": 1547,
+  "destroyed_missing": 0,
+  "catastrophe": {
+   "rows": 47,
+   "off_raster": 1,
+   "nonland": 0,
+   "n": 46,
+   "median_pct": 88.37678088909868
+  },
+  "ordinary": {
+   "rows": 1213,
+   "off_raster": 169,
+   "nonland": 0,
+   "n": 1044,
+   "median_pct": 89.0949385773546
+  },
+  "P": 0.47772988505747127,
+  "P_lo": 0.38476464892553724,
+  "P_hi": 0.5776434699317007
+ },
+ "words": {
+  "W-LIFT": "CONCENTRATES",
+  "W-COIN": "COIN FLIP",
+  "W-NUMBER": "AGREES",
+  "W-NUMBER_parts": {
+   "(a) top-5%": "AGREES",
+   "(b) P": "AGREES",
+   "(b) cat median": "AGREES",
+   "(b) ord median": "AGREES"
+  }
+ },
+ "beside": {
+  "a_3x3": {
+   "n": 2532,
+   "top1": 0.07345971563981042,
+   "top5": 0.2626382306477093,
+   "top10": 0.4206161137440758,
+   "top25": 0.7507898894154819,
+   "median_pct": 87.41114640193362
+  },
+  "b_3x3_P": 0.47634516075295685,
+  "b_3x3_median": {
+   "catastrophe": 90.16849081101708,
+   "ordinary": 90.85765223837612
+  },
+  "chance_single": {
+   "top1": 0.00962,
+   "top5": 0.04963,
+   "top10": 0.099685,
+   "top25": 0.249375
+  },
+  "chance_3x3": {
+   "top1": 0.011435,
+   "top5": 0.05963,
+   "top10": 0.11822,
+   "top25": 0.296785
+  }
+ }
+}

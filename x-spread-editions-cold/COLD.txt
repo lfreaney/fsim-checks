@@ -1,0 +1,9 @@
+x-spread-editions-cold - cold rebuild of B1918g (coldrun.py)
+points 60000 (seed 0); dropped (nodata or BP<=0 in either edition) 19421; burnable 40579
+perimeters 2010-2020: 995; statewide q90 ed2 0.017636 ed3 0.0302367
+all       n  40579  Spearman 0.693  ed2-top n  4059  keep-share 0.434
+unburned  n  36816  Spearman 0.741  ed2-top n  3468  keep-share 0.498
+scar      n   3763  Spearman 0.085  ed2-top n   591  keep-share 0.056
+unburned keep-share 95% bootstrap (2000, seed 0): 0.481 - 0.515  (skipped 0)
+beside: unburned Spearman by latitude: 32.5-35 n 6640 rho 0.852; 35-38 n 14003 rho 0.805; 38-42.1 n 16173 rho 0.595
+W-CHURN CHURNS   W-SCAR FIRE MOVES MORE   (W-NUMBER is set in READING.md against out/EDITIONS.txt)

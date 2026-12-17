@@ -1,0 +1,34 @@
+x-spread-fsim-lift-cold - cold run (RULE 3492107), coldrun.py
+
+map raw/ed2/CONUS_iBP.tif shape (10803, 17132) land cells 110,848,775
+
+(a) WFIGS >= 1,000 ac, start >= 2020-04-01, lat 24-50, lon -125..-66; map ed2, single cell
+  rows in file 2879; on/after 2020-04-01 2854; inside box 2534; off raster 0; on non-land cell 3
+  n = 2531
+  share in national top  1% of land: 6.6%
+  share in national top  5% of land: 22.0%
+  share in national top 10% of land: 36.2%
+  share in national top 25% of land: 65.8%
+  median percentile: 84.0
+
+(b) ICS-209-PLUS wildfire incidents, discovered 2017-2020, final acres >= 1,000, origin longitude < -104; map ed1? NO - see note
+    (map: ed2, the only map the RULE gives as input, though the docstring pairs 2017-2020 fires with ed1 - call K9)
+  rows in member 34622; discovered 2017-2020 6113; >= 1,000 ac 2015; no origin coords 0; West 1547 (FOD point 1532, POO 15); destroyed missing 0
+  catastrophe: rows 47; off raster 1; non-land cell 0; n = 46; median percentile 88.4
+  ordinary: rows 1213; off raster 169; non-land cell 0; n = 1044; median percentile 89.1
+  P(catastrophe origin percentile > ordinary), ties half: 0.478  bootstrap 95% [0.385, 0.578] (2,000, seed 0)
+
+WORDS
+  W-LIFT  CONCENTRATES  ((a) top-5% share 22.0%; bars 15 / 7.5)
+  W-COIN  COIN FLIP  (P 0.478 [0.385, 0.578])
+  W-NUMBER AGREES
+    (a) 22.0 vs 22 (|d| 0.0); P 0.478 vs 0.47 (|d| 0.008); medians 88.4 / 89.1 vs 88 / 89 (|d| 0.4 / 0.1)
+
+BESIDE (not words)
+  (a) at the 3x3 max: n 2532; top 1/5/10/25 7.3%, 26.3%, 42.1%, 75.1%; median 87.4
+  (b) catastrophe at 3x3 max: n 46; median 90.2
+  (b) ordinary at 3x3 max: n 1044; median 90.9
+  (b) P at 3x3 max: 0.476
+  chance, single cell (200,000 land cells, seed 1): top 1/5/10/25 1.0%, 5.0%, 10.0%, 24.9%; median 49.7
+  chance, 3x3 max: top 1/5/10/25 1.1%, 6.0%, 11.8%, 29.7%; median 58.3
+  lift over chance, top 5%: single 4.43x; 3x3 max 4.40x
