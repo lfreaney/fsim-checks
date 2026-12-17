@@ -1,0 +1,32 @@
+1. Lift at the single cell, 2nd edition (WFIGS fires discovered Apr 2020-2025)
+   initial-report coordinates (file lat/lon):
+  >= 1,000 acres               n  2531  top1    7%  top5   22%  top10   36%  top25   66%  median  84.0
+  >= 10,000 acres              n   533  top1    7%  top5   31%  top10   45%  top25   71%  median  88.3
+  >= 100,000 acres             n    64  top1    6%  top5   38%  top10   50%  top25   73%  median  90.0
+   point geometry (gx, gy):
+  >= 1,000 acres               n  2534  top1    7%  top5   23%  top10   38%  top25   68%  median  85.1
+
+2. The two WFIGS coordinates
+  fires with both recorded: 2169; median separation 0.70 km; over 5 km 19%
+
+3. Non-burnable cells and the lift against burnable land (top-5% share / 5%)
+  land cells mapped BP = 0: 25.7% of 110,848,775
+  national, burnable cells only: top-5% share 19.9% -> 4.0x chance (n 2300)
+  West, all land cells: top-5% share 13.4% -> 2.7x chance (n 1648)
+  West, burnable cells: top-5% share 12.9% -> 2.6x chance (n 1517)
+
+4. Single fires (national percentile; single cell / highest of the nine around the point)
+  EAST TROUBLESOME 2020-10-14 WFIGS initial                     39.5 /  39.5
+  EAST TROUBLESOME 2020-10-14 WFIGS point geometry              39.5 /  39.5
+  Marshall 2021-12-30 WFIGS initial                              0.0 /  56.0
+  Marshall 2021-12-30 WFIGS point geometry                      82.9 /  84.8
+  EAST TROUBLESOME 2020 ICS-209 largest FPA-FOD point           39.5 /  39.5
+  EAST TROUBLESOME 2020 ICS-209 point of origin                 39.5 /  39.5
+  Almeda Drive 2020 ICS-209 largest FPA-FOD point                0.0 /  25.7
+  Almeda Drive 2020 ICS-209 point of origin                      0.0 /  63.5
+  CENTRAL LNU COMPLEX 2017 ICS-209 point of origin               0.0 /  47.8
+  ATLAS 2017 ICS-209 largest FPA-FOD point                      84.5 /  84.8
+  ATLAS 2017 ICS-209 point of origin                            84.2 /  84.8
+
+5. Share of 2021-2025 California perimeter area burned in 2021
+  year from attr_FireDiscoveryDateTime; union area 2021-2025 4,976,477 acres; 2021 2,567,328 acres; share 52%
